@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#8F432A"/>
+  
+    <rect x="0.0" y="0.0" width="512.0" height="512.0" fill="#F7F2E6"/>
+    
+  <g>
+    <rect x="0.0" y="0.0" width="256.0" height="512.0" fill="#FFFFFF"/>
+    <rect x="87.03999999999999" y="0.0" width="81.92" height="512.0" fill="#C8102E"/>
+    <rect x="0.0" y="215.04" width="256.0" height="81.92" fill="#C8102E"/>
+  </g>
+    <g transform="translate(260.72,72.08) scale(0.88)">
+      
+  <g fill="#8F432A">
+    <!-- coda: tre penne a falce -->
+    <path d="M160 240 C 200 200, 232 140, 248 68 C 246 132, 230 192, 176 262 Z"/>
+    <path d="M156 258 C 206 232, 248 176, 270 116 C 260 182, 238 234, 174 284 Z"/>
+    <path d="M152 276 C 204 268, 248 230, 274 182 C 256 238, 226 274, 170 302 Z"/>
+    <!-- corpo -->
+    <ellipse cx="122" cy="252" rx="62" ry="52"/>
+    <!-- petto -->
+    <circle cx="86" cy="252" r="50"/>
+    <!-- collo -->
+    <path d="M52 214 C 48 176, 56 142, 70 122 L 112 142 C 98 176, 104 212, 134 240 L 92 250 Z"/>
+    <!-- testa -->
+    <circle cx="70" cy="112" r="28"/>
+    <!-- cresta -->
+    <circle cx="50" cy="82" r="13"/>
+    <circle cx="70" cy="74" r="15"/>
+    <circle cx="90" cy="82" r="13"/>
+    <!-- becco -->
+    <polygon points="44,102 6,113 44,126"/>
+    <!-- bargiglio -->
+    <ellipse cx="58" cy="144" rx="12" ry="18"/>
+    <!-- zampe -->
+    <rect x="104" y="292" width="12" height="52"/>
+    <rect x="138" y="292" width="12" height="52"/>
+    <path d="M116 336 L 74 352 L 116 356 L 128 346 Z"/>
+    <path d="M150 336 L 108 352 L 150 356 L 162 346 Z"/>
+  </g>
+    </g>
+    <rect x="254.0" y="0.0" width="4" height="512.0" fill="#B98A3D"/>
+  <rect x="3.0" y="3.0" width="506.0" height="506.0" fill="none" stroke="#8F432A" stroke-width="6"/>
+</svg>

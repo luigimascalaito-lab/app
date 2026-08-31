@@ -11,7 +11,18 @@ per prefisso dell'originale.
 | `index.html` | l'app completa, dati inclusi (2,9 MB): funziona anche da sola, aperta col doppio clic |
 | `manifest.webmanifest` | nome, icone e colori per l'installazione sul telefono |
 | `sw.js` | service worker: tiene l'app in cache e la fa funzionare senza rete |
+| `icona.svg` | l'icona in formato vettoriale (favicon del browser) |
 | `icona-192.png`, `icona-512.png`, `icona-512-maskable.png`, `icona-apple-180.png` | icone della schermata home |
+| `icona-alternativa-san-giorgio.svg`, `alternativa-san-giorgio-512.png` | variante con la croce di San Giorgio al posto della Union Jack (non usata) |
+
+## Icona
+
+Metà sinistra la bandiera britannica, metà destra il galletto romagnolo su
+fondo carta, divisi da un filetto oro; cornice color ruggine, la stessa tinta
+dell'app. La versione *maskable* ripete il disegno rientrato, perché Android
+ritaglia l'icona a cerchio o a goccia secondo il telefono. Per usare la
+variante con la croce di San Giorgio basta rigenerare le PNG da
+`icona-alternativa-san-giorgio.svg`.
 
 `index.html` funziona da solo; gli altri file servono solo a rendere l'app
 installabile. Se mancano, l'app non dà errore.

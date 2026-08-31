@@ -3,11 +3,12 @@
    fra un aggiornamento e l'altro), con rete di riserva. Per cambiare versione
    dei file basta incrementare VERSIONE: la vecchia cache viene eliminata. */
 
-const VERSIONE = 'dizioneri-en-v1';
+const VERSIONE = 'dizioneri-en-v2';
 const RISORSE = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './icona.svg',
   './icona-192.png',
   './icona-512.png',
   './icona-512-maskable.png',
