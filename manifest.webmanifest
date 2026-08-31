@@ -1,0 +1,25 @@
+{
+  "name": "English ⇄ Romagnol Dictionary",
+  "short_name": "EN ⇄ RGN",
+  "description": "English to Romagnol and Romagnol to English dictionary, drawn from the Romagnol literary corpus.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/dizioneri-en/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#EFE7D6",
+  "theme_color": "#8F432A",
+  "categories": ["books", "education", "reference"],
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "English → Dialect", "url": "./index.html#en" },
+    { "name": "Dialect → English", "url": "./index.html#rom" }
+  ]
+}
